@@ -2,7 +2,7 @@
 
 Free, lightweight, privacy-first networking tools built with HTML, CSS and vanilla JavaScript.
 
-**[Live demo](https://ipcal.mhdfauzanmus.fyi/)** · Version 3.4 · MIT License
+**[Live demo](https://ipcal.mhdfauzanmus.fyi/)** · Version 3.4.1 · MIT License
 
 ## Features
 
@@ -26,7 +26,11 @@ Visit `http://localhost:8080`. No build step, backend, database or package insta
 
 ## Deploy on Debian/Apache
 
-Install Apache (`sudo apt install apache2`). Copy `index.html`, `app-v34.css`, `app-v34.js`, `sw.js`, `manifest.webmanifest` and the three PNG icons into the dedicated document root. Set file permissions to 644 and directory permissions to 755. The included `apache-netcalc.conf` is an optional strict security configuration for `/var/www/html`; review it, enable `mod_headers`, install it in `/etc/apache2/conf-available/`, enable it with `a2enconf apache-netcalc`, then run `apache2ctl configtest` before reloading Apache. Use HTTPS publicly. Disable proxy script injection that conflicts with CSP. Revalidate HTML and service worker files on upgrades; retain old versioned assets during migration.
+Install Apache (`sudo apt install apache2`). Copy `index.html`, `app-v341.css`, `app-v341.js`, `pwa-v341.js`, `sw.js`, `manifest.webmanifest` and the three PNG icons into the dedicated document root. Set file permissions to 644 and directory permissions to 755. The included `apache-netcalc.conf` is an optional strict security configuration for `/var/www/html`; review it, enable `mod_headers`, install it in `/etc/apache2/conf-available/`, enable it with `a2enconf apache-netcalc`, then run `apache2ctl configtest` before reloading Apache. Use HTTPS publicly. Disable proxy script injection that conflicts with CSP. Revalidate HTML and service worker files on upgrades; retain old versioned assets during migration.
+
+## PWA updates
+
+The application status panel shows the loaded version, network status and verified offline assets. Use Check for updates while online. A verified newer waiting worker can be activated explicitly; the page reloads once when the new controller takes over. If upgrading from an older build and its update button is stuck, close every NetCalc tab and installed window, then reopen online. As a last resort clear site data for NetCalc (this removes its offline cache and preferences).
 
 ## Privacy and limitations
 
@@ -34,7 +38,7 @@ Calculations run locally in the browser. The application does not intentionally 
 
 ## Tests
 
-Run `node --test tests/calculations.test.cjs` with Node.js 20+; no npm dependencies. Browser and device testing is still required, particularly for CSP, clipboard, CSV and service worker updates.
+Run `node --test tests/*.test.cjs` with Node.js 20+; no npm dependencies. Browser and device testing is still required, particularly for CSP, clipboard, CSV and service worker updates.
 
 ## Credits
 

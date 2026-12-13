@@ -1,5 +1,10 @@
 # Changelog
 
+## 3.4.1 — PWA stability
+- Version-aware waiting-worker detection, explicit activation, bounded error feedback and one-time reload.
+- Application version, connection and verified offline-cache status; manual update check.
+- No calculator changes.
+
 ## 3.4.0
 - SLA calculator: downtime budget, availability, breach status, calendar and custom periods, UTC incident duration, reference table and copy controls.
 - Updated offline cache and versioned assets.
