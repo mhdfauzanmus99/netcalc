@@ -1,7 +1,7 @@
 # NetCalc — Network Engineer Toolkit
 [![NetCalc CI](https://github.com/mhdfauzanmus99/netcalc/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mhdfauzanmus99/netcalc/actions/workflows/ci.yml)
-![Release](https://img.shields.io/github/v/release/mhdfauzanmus99/netcalc?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
+
+[![Release](https://img.shields.io/github/v/release/mhdfauzanmus99/netcalc?style=flat-square&display_name=tag)](https://github.com/mhdfauzanmus99/netcalc/releases/latest)![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)
 ![PWA](https://img.shields.io/badge/PWA-Supported-purple?style=flat-square)
 ![Dependencies](https://img.shields.io/badge/Runtime_dependencies-0-brightgreen?style=flat-square)
 ![Privacy](https://img.shields.io/badge/Processing-Client_side-blue?style=flat-square)
