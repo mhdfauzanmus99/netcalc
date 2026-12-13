@@ -2,7 +2,7 @@
 
 Free, lightweight, privacy-first networking tools built with HTML, CSS and vanilla JavaScript.
 
-**[Live demo](https://ipcal.mhdfauzanmus.fyi/)** · Version 3.5.1 · MIT License
+**[Live demo](https://ipcal.mhdfauzanmus.fyi/)** · Version 3.6.0 · MIT License
 
 ## Features
 
@@ -27,7 +27,7 @@ Visit `http://localhost:8080`. No build step, backend, database or package insta
 
 ## Deploy on Debian/Apache
 
-Install Apache (`sudo apt install apache2`). Copy `index.html`, `app-v351.css`, `app-v351.js`, `pwa-v351.js`, `sw.js`, `manifest.webmanifest` and the three PNG icons into the dedicated document root. Set file permissions to 644 and directory permissions to 755. The included `apache-netcalc.conf` is an optional strict security configuration for `/var/www/html`; review it, enable `mod_headers`, install it in `/etc/apache2/conf-available/`, enable it with `a2enconf apache-netcalc`, then run `apache2ctl configtest` before reloading Apache. Use HTTPS publicly. Disable proxy script injection that conflicts with CSP. Revalidate HTML and service worker files on upgrades; retain old versioned assets during migration.
+Install Apache (`sudo apt install apache2`). Copy `index.html`, `app-v360.css`, `app-v360.js`, `pwa-v360.js`, `sw.js`, `manifest.webmanifest` and the three PNG icons into the dedicated document root. Set file permissions to 644 and directory permissions to 755. The included `apache-netcalc.conf` is an optional strict security configuration for `/var/www/html`; review it, enable `mod_headers`, install it in `/etc/apache2/conf-available/`, enable it with `a2enconf apache-netcalc`, then run `apache2ctl configtest` before reloading Apache. Use HTTPS publicly. Disable proxy script injection that conflicts with CSP. Revalidate HTML and service worker files on upgrades; retain old versioned assets during migration.
 
 ## PWA updates
 
@@ -51,3 +51,9 @@ This project was developed collaboratively with AI assistance; it is independent
 ## License
 
 MIT; see [LICENSE](LICENSE).
+
+## Automated quality checks (CI)
+
+GitHub Actions runs the Node tests, JavaScript syntax checks, deployment archive validation and Playwright smoke tests on Chromium, Firefox and WebKit on pushes and pull requests. See the **Actions → NetCalc CI** tab for the actual status. WebKit is a useful Safari-engine proxy, not a substitute for physical Safari/iOS testing. Browser smoke tests cover core calculator navigation, references, VLSM, route summary, CSP and offline reload; they do not cover every UI interaction.
+
+To build the deployment archive locally, run `python3 scripts/package.py`. It writes a versioned ZIP to `dist/` with 0644 permissions. GitHub Actions also uploads the ZIP as a workflow artifact; publishing a GitHub Release and deploying to Apache remain manual. Test-only dependencies are not included in production.

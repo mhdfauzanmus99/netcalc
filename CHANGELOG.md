@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.6.0 — Development quality
+
+- GitHub Actions unit, packaging and cross-browser smoke tests.
+- Validated static deployment archives with 0644 file permissions.
+- No calculator changes.
+
 ## 3.5.1 — UI & UX refinement
 
 - Collapse secondary calculator sections by default, with locally remembered preferences.
