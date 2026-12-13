@@ -26,8 +26,18 @@ const assert = require('node:assert/strict');
  await page.locator('#ref6').click();
  assert.equal(await page.locator('#ipv6ref tr').count(),129);
  assert.deepEqual(errors,[]); assert.deepEqual(await page.evaluate(()=>window.cspErrors),[]);
- await page.waitForFunction(()=>!!navigator.serviceWorker.controller,{},{timeout:30000});
- await context.setOffline(true); await page.reload();
+ await page.waitForFunction(async () => {
+    if (!navigator.serviceWorker.controller) return false;
+    const cache = await caches.open('netcalc-v3.6.0');
+    return !!(await cache.match(
+        new URL('index.html', location.href).href
+    ));
+}, {}, { timeout: 30000 });
+
+await context.setOffline(true);
+await page.goto('http://127.0.0.1:8080/', {
+    waitUntil: 'domcontentloaded'
+});
  await page.locator('#cidr').fill('10.0.0.1/30'); await page.locator('#form button').click();
  await page.locator('#result').getByText('10.0.0.0/30',{exact:true}).waitFor();
  assert.deepEqual(errors,[]); console.log(`${name}: calculator, reference, summary, VLSM, CSP and offline smoke checks passed`);
