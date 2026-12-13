@@ -1,5 +1,5 @@
 const {test}=require('node:test'), assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm'),crypto=require('node:crypto');
-const s=fs.readFileSync(require('node:path').join(__dirname,'../app-v350.js'),'utf8');const ctx=vm.createContext({crypto:crypto.webcrypto});
+const s=fs.readFileSync(require('node:path').join(__dirname,'../app-v351.js'),'utf8');const ctx=vm.createContext({crypto:crypto.webcrypto});
 for(const name of ['parse4','parse6','fmt4','expanded','fmt6','parse','parseMac','macCalc','randomMac']){const start=s.indexOf('function '+name+'(');const end=['parseMac','macCalc'].includes(name)?s.indexOf('\n}',start)+2:s.indexOf('\n',start);vm.runInContext(s.slice(start,end),ctx)}
 const run=x=>vm.runInContext(x,ctx), val=(mac,prefix,key)=>run(`Object.fromEntries(macCalc(${JSON.stringify(mac)},${JSON.stringify(prefix)}))[${JSON.stringify(key)}]`);
 test('standard EUI-64 example',()=>assert.equal(val('00:11:22:33:44:55','2001:db8::/64','IPv6 address from prefix'),'2001:db8::211:22ff:fe33:4455'));

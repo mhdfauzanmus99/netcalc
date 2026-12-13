@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.5.1 — UI & UX refinement
+
+- Collapse secondary calculator sections by default, with locally remembered preferences.
+- Switch IPv4/IPv6 reference tables; show common prefixes or all 33/129 prefix lengths.
+- Keep main results and copy controls visible. Improve reference table scrolling on mobile.
+
 ## 3.5.0 — MAC & IPv6 EUI-64 tools
 - MAC format conversion, individual/group and administration-bit classification.
 - Modified EUI-64 interface identifiers, link-local and custom /64 IPv6 addresses.
