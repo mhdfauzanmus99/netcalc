@@ -1,6 +1,13 @@
 # NetCalc — Network Engineer Toolkit
 [![NetCalc CI](https://github.com/mhdfauzanmus99/netcalc/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/mhdfauzanmus99/netcalc/actions/workflows/ci.yml)
 
+![GitHub release](https://img.shields.io/github/v/release/mhdfauzanmus99/netcalc)
+![License](https://img.shields.io/badge/License-MIT-blue)
+![PWA](https://img.shields.io/badge/PWA-Supported-purple)
+![Dependencies](https://img.shields.io/badge/Runtime_dependencies-0-brightgreen)
+![Privacy](https://img.shields.io/badge/Processing-Client_side-blue)
+![Offline](https://img.shields.io/badge/Offline-Supported-brightgreen)
+
 Free, lightweight, privacy-first networking tools built with HTML, CSS and vanilla JavaScript.
 
 **[Live demo](https://ipcal.mhdfauzanmus.fyi/)** · Version 3.6.0 · MIT License
@@ -58,10 +65,3 @@ MIT; see [LICENSE](LICENSE).
 GitHub Actions runs the Node tests, JavaScript syntax checks, deployment archive validation and Playwright smoke tests on Chromium, Firefox and WebKit on pushes and pull requests. See the **Actions → NetCalc CI** tab for the actual status. WebKit is a useful Safari-engine proxy, not a substitute for physical Safari/iOS testing. Browser smoke tests cover core calculator navigation, references, VLSM, route summary, CSP and offline reload; they do not cover every UI interaction.
 
 To build the deployment archive locally, run `python3 scripts/package.py`. It writes a versioned ZIP to `dist/` with 0644 permissions. GitHub Actions also uploads the ZIP as a workflow artifact; publishing a GitHub Release and deploying to Apache remain manual. Test-only dependencies are not included in production.
-
-![GitHub release](https://img.shields.io/github/v/release/mhdfauzanmus99/netcalc)
-![License](https://img.shields.io/badge/License-MIT-blue)
-![PWA](https://img.shields.io/badge/PWA-Supported-purple)
-![Dependencies](https://img.shields.io/badge/Runtime_dependencies-0-brightgreen)
-![Privacy](https://img.shields.io/badge/Processing-Client_side-blue)
-![Offline](https://img.shields.io/badge/Offline-Supported-brightgreen)
