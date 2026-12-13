@@ -1,0 +1,15 @@
+# Changelog
+
+## 3.3.0 — First public release (2026-12-13)
+- Bandwidth and transfer calculators, utilisation, consumption and unit conversion.
+- Preserves previous networking tools and PWA functionality.
+
+## Earlier development milestones
+- 3.2.1: Extended tunnel presets and configurable IPsec overhead.
+- 3.2: MTU/MSS calculator and ping command generation.
+- 3.1: Mixed CIDR and host-count VLSM, CSV and free ranges.
+- 3.0: Toolkit navigation, handover, VLSM, aggregation and external JS/CSS for CSP.
+- 2.3: Installable offline PWA.
+- 2.2: Copy controls, comparison, reference tables and themes.
+- 2.1: Address classification improvements.
+- 2.0: IPv6 reference table.

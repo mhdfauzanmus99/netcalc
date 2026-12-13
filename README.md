@@ -1,0 +1,47 @@
+# NetCalc — Network Engineer Toolkit
+
+Free, lightweight, privacy-first networking tools built with HTML, CSS and vanilla JavaScript.
+
+**[Live demo](https://ipcal.mhdfauzanmus.fyi/)** · Version 3.3 · MIT License
+
+## Features
+
+- IPv4/IPv6 subnet calculations, reference tables, subnet splitting and IP comparison.
+- IPv4 VLSM planner with mixed CIDR and host-count requests, remaining CIDRs and CSV export.
+- Exact IPv4/IPv6 route aggregation and IPv4 customer handover generator.
+- MTU/MSS estimates with stacked encapsulations, L2TP/IPsec and configurable overhead.
+- Bandwidth, transfer duration, utilisation, data consumption and unit conversion.
+- Copy controls, responsive layout, themes and installable offline PWA.
+
+## Run locally
+
+Serve the application directory with any static HTTP server. For example, if Python 3 is installed:
+
+```sh
+python3 -m http.server 8080
+```
+
+Visit `http://localhost:8080`. No build step, backend, database or package installation is needed. PWA installation and service workers require HTTPS or localhost in a supported browser.
+
+## Deploy on Debian/Apache
+
+Install Apache (`sudo apt install apache2`). Copy `index.html`, `app-v33.css`, `app-v33.js`, `sw.js`, `manifest.webmanifest` and the three PNG icons into the dedicated document root. Set file permissions to 644 and directory permissions to 755. The included `apache-netcalc.conf` is an optional strict security configuration for `/var/www/html`; review it, enable `mod_headers`, install it in `/etc/apache2/conf-available/`, enable it with `a2enconf apache-netcalc`, then run `apache2ctl configtest` before reloading Apache. Use HTTPS publicly. Disable proxy script injection that conflicts with CSP. Revalidate HTML and service worker files on upgrades; retain old versioned assets during migration.
+
+## Privacy and limitations
+
+Calculations run locally in the browser. The application does not intentionally send entered addresses to external APIs. Hosting providers may collect ordinary request logs and security telemetry. Theme preferences are stored locally; offline assets are cached by the service worker. MTU and bandwidth estimates are not live measurements. Verify calculations before production use; route aggregation does not verify routing policy or next hops.
+
+## Tests
+
+Run `node --test tests/calculations.test.cjs` with Node.js 20+; no npm dependencies. Browser and device testing is still required, particularly for CSP, clipboard, CSV and service worker updates.
+
+## Credits
+
+- **Fauzan Mustaffa** — project creator, maintainer, networking requirements, deployment and testing.
+- **ChatGPT (OpenAI)** — AI-assisted coding, calculations, interface design, documentation and troubleshooting.
+
+This project was developed collaboratively with AI assistance; it is independently maintained and is not an official OpenAI product or endorsement.
+
+## License
+
+MIT; see [LICENSE](LICENSE).
