@@ -2,7 +2,7 @@
 
 Free, lightweight, privacy-first networking tools built with HTML, CSS and vanilla JavaScript.
 
-**[Live demo](https://ipcal.mhdfauzanmus.fyi/)** · Version 3.3 · MIT License
+**[Live demo](https://ipcal.mhdfauzanmus.fyi/)** · Version 3.4 · MIT License
 
 ## Features
 
@@ -11,6 +11,7 @@ Free, lightweight, privacy-first networking tools built with HTML, CSS and vanil
 - Exact IPv4/IPv6 route aggregation and IPv4 customer handover generator.
 - MTU/MSS estimates with stacked encapsulations, L2TP/IPsec and configurable overhead.
 - Bandwidth, transfer duration, utilisation, data consumption and unit conversion.
+- SLA availability, downtime budgets, calendar-month or custom reporting periods and UTC incident timestamps.
 - Copy controls, responsive layout, themes and installable offline PWA.
 
 ## Run locally
@@ -25,11 +26,11 @@ Visit `http://localhost:8080`. No build step, backend, database or package insta
 
 ## Deploy on Debian/Apache
 
-Install Apache (`sudo apt install apache2`). Copy `index.html`, `app-v33.css`, `app-v33.js`, `sw.js`, `manifest.webmanifest` and the three PNG icons into the dedicated document root. Set file permissions to 644 and directory permissions to 755. The included `apache-netcalc.conf` is an optional strict security configuration for `/var/www/html`; review it, enable `mod_headers`, install it in `/etc/apache2/conf-available/`, enable it with `a2enconf apache-netcalc`, then run `apache2ctl configtest` before reloading Apache. Use HTTPS publicly. Disable proxy script injection that conflicts with CSP. Revalidate HTML and service worker files on upgrades; retain old versioned assets during migration.
+Install Apache (`sudo apt install apache2`). Copy `index.html`, `app-v34.css`, `app-v34.js`, `sw.js`, `manifest.webmanifest` and the three PNG icons into the dedicated document root. Set file permissions to 644 and directory permissions to 755. The included `apache-netcalc.conf` is an optional strict security configuration for `/var/www/html`; review it, enable `mod_headers`, install it in `/etc/apache2/conf-available/`, enable it with `a2enconf apache-netcalc`, then run `apache2ctl configtest` before reloading Apache. Use HTTPS publicly. Disable proxy script injection that conflicts with CSP. Revalidate HTML and service worker files on upgrades; retain old versioned assets during migration.
 
 ## Privacy and limitations
 
-Calculations run locally in the browser. The application does not intentionally send entered addresses to external APIs. Hosting providers may collect ordinary request logs and security telemetry. Theme preferences are stored locally; offline assets are cached by the service worker. MTU and bandwidth estimates are not live measurements. Verify calculations before production use; route aggregation does not verify routing policy or next hops.
+Calculations run locally in the browser. The application does not intentionally send entered addresses to external APIs. Hosting providers may collect ordinary request logs and security telemetry. Theme preferences are stored locally; offline assets are cached by the service worker. MTU and bandwidth estimates are not live measurements. SLA results assume continuous service and user-supplied counted downtime; contractual exclusions and start criteria must be verified. Verify calculations before production use; route aggregation does not verify routing policy or next hops.
 
 ## Tests
 

@@ -1,5 +1,9 @@
 # Changelog
 
+## 3.4.0
+- SLA calculator: downtime budget, availability, breach status, calendar and custom periods, UTC incident duration, reference table and copy controls.
+- Updated offline cache and versioned assets.
+
 ## 3.3.0 — First public release (2026-12-13)
 - Bandwidth and transfer calculators, utilisation, consumption and unit conversion.
 - Preserves previous networking tools and PWA functionality.
