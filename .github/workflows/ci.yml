@@ -1,4 +1,5 @@
 name: NetCalc CI
+run-name: NetCalc Build & Compatibility Tests
 on:
   push:
   pull_request:
