@@ -1,6 +1,6 @@
-const VERSION='3.4.1';
-const CACHE='netcalc-v3.4.1';
-const FILES=['index.html','app-v341.css','app-v341.js','pwa-v341.js','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
+const VERSION='3.5.0';
+const CACHE='netcalc-v3.5.0';
+const FILES=['index.html','app-v350.css','app-v350.js','pwa-v350.js','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
 const url=f=>new URL(f,self.registration.scope).href;
 self.addEventListener('install',e=>e.waitUntil((async()=>{
   const c=await caches.open(CACHE);

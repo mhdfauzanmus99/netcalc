@@ -2,7 +2,7 @@
 
 Free, lightweight, privacy-first networking tools built with HTML, CSS and vanilla JavaScript.
 
-**[Live demo](https://ipcal.mhdfauzanmus.fyi/)** · Version 3.4.1 · MIT License
+**[Live demo](https://ipcal.mhdfauzanmus.fyi/)** · Version 3.5.0 · MIT License
 
 ## Features
 
@@ -12,6 +12,7 @@ Free, lightweight, privacy-first networking tools built with HTML, CSS and vanil
 - MTU/MSS estimates with stacked encapsulations, L2TP/IPsec and configurable overhead.
 - Bandwidth, transfer duration, utilisation, data consumption and unit conversion.
 - SLA availability, downtime budgets, calendar-month or custom reporting periods and UTC incident timestamps.
+- MAC format conversion, address classification, random locally administered unicast MAC generation and Modified EUI-64 IPv6 address derivation.
 - Copy controls, responsive layout, themes and installable offline PWA.
 
 ## Run locally
@@ -26,7 +27,7 @@ Visit `http://localhost:8080`. No build step, backend, database or package insta
 
 ## Deploy on Debian/Apache
 
-Install Apache (`sudo apt install apache2`). Copy `index.html`, `app-v341.css`, `app-v341.js`, `pwa-v341.js`, `sw.js`, `manifest.webmanifest` and the three PNG icons into the dedicated document root. Set file permissions to 644 and directory permissions to 755. The included `apache-netcalc.conf` is an optional strict security configuration for `/var/www/html`; review it, enable `mod_headers`, install it in `/etc/apache2/conf-available/`, enable it with `a2enconf apache-netcalc`, then run `apache2ctl configtest` before reloading Apache. Use HTTPS publicly. Disable proxy script injection that conflicts with CSP. Revalidate HTML and service worker files on upgrades; retain old versioned assets during migration.
+Install Apache (`sudo apt install apache2`). Copy `index.html`, `app-v350.css`, `app-v350.js`, `pwa-v350.js`, `sw.js`, `manifest.webmanifest` and the three PNG icons into the dedicated document root. Set file permissions to 644 and directory permissions to 755. The included `apache-netcalc.conf` is an optional strict security configuration for `/var/www/html`; review it, enable `mod_headers`, install it in `/etc/apache2/conf-available/`, enable it with `a2enconf apache-netcalc`, then run `apache2ctl configtest` before reloading Apache. Use HTTPS publicly. Disable proxy script injection that conflicts with CSP. Revalidate HTML and service worker files on upgrades; retain old versioned assets during migration.
 
 ## PWA updates
 

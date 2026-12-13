@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.5.0 — MAC & IPv6 EUI-64 tools
+- MAC format conversion, individual/group and administration-bit classification.
+- Modified EUI-64 interface identifiers, link-local and custom /64 IPv6 addresses.
+- Random locally administered unicast MACs and copy controls.
+- Updated versioned assets and offline cache.
+
 ## 3.4.1 — PWA stability
 - Version-aware waiting-worker detection, explicit activation, bounded error feedback and one-time reload.
 - Application version, connection and verified offline-cache status; manual update check.
